@@ -28,14 +28,3 @@ Outside of research, I follow soccer closely and am a Borussia Dortmund supporte
 ![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NetworkX](https://img.shields.io/badge/networkx-000000?style=for-the-badge)
 ![OSMnx](https://img.shields.io/badge/osmnx-4CAF50?style=for-the-badge)
-
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=manpazito&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![](https://nirzak-streak-stats.vercel.app/?user=manpazito&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=manpazito&theme=tokyonight&hide_border=true&layout=compact)
-
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=manpazito&theme=algolia&no-frame=true&no-bg=true)
