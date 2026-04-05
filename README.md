@@ -7,11 +7,14 @@ My broader interests include large-scale transportation networks, stochastic mod
 
 I am open to collaborating on research at the intersection of optimization, mobility systems, and applied machine learning.
 
-Outside of research, I follow soccer closely and am a Borussia Dortmund supporter, with a strong interest in tactical analysis.
+Outside of research, I follow soccer closely and support Borussia Dortmund. I spend time making music and am committed to autism advocacy, particularly in improving accessibility and inclusivity within transportation systems.
 
 ## 🌐 Socials
+[![Website](https://img.shields.io/badge/Website-000000?logo=google-chrome&logoColor=white)](https://manpazito.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/manpazito)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/manpazito)
+[![GitHub](https://img.shields.io/badge/GitHub-12100E?logo=github&logoColor=white)](https://github.com/manpazito)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-5964-9495)
+[![Instagram](https://img.shields.io/badge/Instagram-12100E?logo=instagram&logoColor=white)](https://instagram.com/manpazito)
 
 ## 💻 Tech Stack
 
