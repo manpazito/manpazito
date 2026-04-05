@@ -13,7 +13,7 @@ Outside of research, I follow soccer closely and am a Borussia Dortmund supporte
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/manpazito)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/manpazito)
 
-# 💻 Tech Stack
+## 💻 Tech Stack
 
 ### 🧠 Machine Learning & Data Science
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
